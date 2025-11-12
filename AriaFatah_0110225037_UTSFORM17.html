@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Upload Foto Masjid</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <fieldset>
+        <legend>Form Upload Foto Masjid</legend>
+        <form>
+            <label for="mesjid-name">Nama Mesjid</label>
+            <select name="mesjid-name" id="mesjid-name">
+                <option value="Mesjid Istiqal">Mesjid Istiqal</option>
+                <option value="Mesjid Kubah Emas">Mesjid Kubah Emas</option>
+                <option value="Mesjid NF">Mesjid NF</option>
+            </select>
+            <label for="judul-foto">Judul Foto *</label>
+            <input id="judul-foto" type="text" required>
+            <label for="keterangan-foto">Keterangan Foto</label>
+            <textarea name="keterangan-foto" id="keterangan-foto"></textarea>
+            <input type="file" id="upload-foto" accept="image/*" required>
+            <button type="submit">Submit</button> <button type="reset">Reset</button>
+        </form>
+    </fieldset>
+    <fieldset class="container">
+        <legend>Gallery Foto Mesjid</legend>
+        <div class="card">
+            <img src="./images/masjid_1.png" alt="foto mesjid istiqal">
+            <h3>Mesjid Istiqal</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit voluptatum blanditiis libero quibusdam placeat quo voluptates ipsam consectetur, alias ipsa aliquam modi accusamus. Consequatur asperiores velit quas quasi. Quia, quae?</p>
+        </div>
+        <div class="card">
+            <img src="./images/masjid_2.jpg" alt="foto mesjid kubah emas">
+            <h3>Mesjid Kubah Emas</h3>
+            <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Sit voluptatum blanditiis libero quibusdam placeat quo voluptates ipsam consectetur, alias ipsa aliquam modi accusamus. Consequatur asperiores velit quas quasi. Quia, quae?</p>
+        </div>
+    </fieldset>
+</body>
+</html>
